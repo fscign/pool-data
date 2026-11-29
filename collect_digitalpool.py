@@ -1,4 +1,4 @@
-"""DigitalPool (digitalpool.com): matches of chosen players only (now: Estonian players). Added 27 Nov 2026.
+"""DigitalPool (digitalpool.com): matches of chosen players only (Estonian, Latvian, Lithuanian and German players). Added 27 Nov 2026.
 
 DigitalPool keeps its results in a GraphQL API (api-nyc.digitalpool.com/v1/graphql, answers without a login). We read
 only public result fields (names, flags, scores, races, rounds, tournament name/date/game/venue) and never personal fields.
@@ -6,7 +6,7 @@ Requests are slow (one every 3 s) and few: a full read once, then only tournamen
 
 Who is searched: data/digitalpool_search.json
   countries: player flags to take (e.g. EE, EST, Estonia)
-  names: [full name, first-name pattern, surname pattern]; '_' stands for one letter with an accent (Mägi -> M_gi)
+  names: [full name, first-name pattern, surname pattern, country]; '_' stands for one letter with an accent (Mägi -> M_gi)
 
 Output data/digitalpool_raw.json.gz:
   tournaments: {id: [name, start date, game_type, tournament_type, venue name, venue country, is_test, handicap_format, slug]}
@@ -71,8 +71,10 @@ def save():
 
 C = SEARCH['countries']
 changed = keep(query({'_or': [{'challenger1_country': {'_in': C}}, {'challenger2_country': {'_in': C}}]})); time.sleep(DELAY)
-for full_name, first, last in SEARCH['names']:
-    pats = [f'%{first}%{last}%', f'%{last}%{first}%']
+# five players per query (29 Nov 2026: Estonia, Latvia, Lithuania and Germany, 340 players), so the API gets 68 queries, not 340
+N = SEARCH['names']
+for i in range(0, len(N), 5):
+    pats = [p for n in N[i:i + 5] for p in (f'%{n[1]}%{n[2]}%', f'%{n[2]}%{n[1]}%')]
     w = {'_or': [{f'challenger{k}_name': {'_ilike': p}} for p in pats for k in (1, 2)]}
     changed += keep(query(w)); time.sleep(DELAY)
 if full: D['full_read'] = datetime.date.today().isoformat()

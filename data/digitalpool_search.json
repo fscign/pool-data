@@ -3,410 +3,2059 @@
 "EE",
 "EST",
 "Estonia",
-"ee",
-"est"
+"LV",
+"LAT",
+"Latvia",
+"LT",
+"LTU",
+"LIT",
+"Lithuania",
+"DE",
+"GER",
+"Germany",
+"Deutschland"
 ],
 "names": [
 [
 "Denis Grabe",
 "Denis",
-"Grabe"
+"Grabe",
+"EST"
 ],
 [
 "Mark Mägi",
 "Mark",
-"M_gi"
+"M_gi",
+"EST"
 ],
 [
 "Karl Gnadeberg",
 "Karl",
-"Gnadeberg"
+"Gnadeberg",
+"EST"
+],
+[
+"Oliver Ruuger",
+"Oliver",
+"Ruuger",
+"EST"
 ],
 [
 "Mihkel Rehepapp",
 "Mihkel",
-"Rehepapp"
+"Rehepapp",
+"EST"
 ],
 [
 "Raimo Teesaar",
 "Raimo",
-"Teesaar"
+"Teesaar",
+"EST"
 ],
 [
 "Erki Erm",
 "Erki",
-"Erm"
+"Erm",
+"EST"
 ],
 [
 "Rafig Adigazalov",
 "Rafig",
-"Adigazalov"
+"Adigazalov",
+"EST"
 ],
 [
 "Gert Maimre",
 "Gert",
-"Maimre"
+"Maimre",
+"EST"
 ],
 [
 "Joonas Saska",
 "Joonas",
-"Saska"
-],
-[
-"Rainer Laar",
-"Rainer",
-"Laar"
+"Saska",
+"EST"
 ],
 [
 "Revo Maimre",
 "Revo",
-"Maimre"
+"Maimre",
+"EST"
+],
+[
+"Rainer Laar",
+"Rainer",
+"Laar",
+"EST"
 ],
 [
 "Oliver Lepp",
 "Oliver",
-"Lepp"
+"Lepp",
+"EST"
 ],
 [
 "Aleksandr Jermikimov",
 "Aleksandr",
-"Jermikimov"
-],
-[
-"Stanislav Saiov",
-"Stanislav",
-"Saiov"
+"Jermikimov",
+"EST"
 ],
 [
 "Sander Kont",
 "Sander",
-"Kont"
+"Kont",
+"EST"
+],
+[
+"Stanislav Saiov",
+"Stanislav",
+"Saiov",
+"EST"
 ],
 [
 "Kait Hinn",
 "Kait",
-"Hinn"
+"Hinn",
+"EST"
 ],
 [
 "Juss Saska",
 "Juss",
-"Saska"
+"Saska",
+"EST"
 ],
 [
 "Illimar Ventsel",
 "Illimar",
-"Ventsel"
+"Ventsel",
+"EST"
 ],
 [
 "Eltsin Zabitov",
 "Eltsin",
-"Zabitov"
+"Zabitov",
+"EST"
 ],
 [
 "Sander Tamm",
 "Sander",
-"Tamm"
+"Tamm",
+"EST"
 ],
 [
 "Tauri Imsi",
 "Tauri",
-"Imsi"
+"Imsi",
+"EST"
 ],
 [
 "Mario Palumets",
 "Mario",
-"Palumets"
+"Palumets",
+"EST"
 ],
 [
 "Maario Hussar",
 "Maario",
-"Hussar"
+"Hussar",
+"EST"
 ],
 [
 "Kristjan Kama",
 "Kristjan",
-"Kama"
+"Kama",
+"EST"
 ],
 [
 "Simo Saarniit",
 "Simo",
-"Saarniit"
+"Saarniit",
+"EST"
 ],
 [
 "Mikk Pettai",
 "Mikk",
-"Pettai"
+"Pettai",
+"EST"
 ],
 [
 "Gert Gnadeberg",
 "Gert",
-"Gnadeberg"
+"Gnadeberg",
+"EST"
 ],
 [
 "Henrik-Johann Ligi",
 "Henrik-Johann",
-"Ligi"
-],
-[
-"Tauno Markovskis",
-"Tauno",
-"Markovskis"
+"Ligi",
+"EST"
 ],
 [
 "Mirko Raid",
 "Mirko",
-"Raid"
+"Raid",
+"EST"
+],
+[
+"Tauno Markovskis",
+"Tauno",
+"Markovskis",
+"EST"
 ],
 [
 "Rein Luik",
 "Rein",
-"Luik"
+"Luik",
+"EST"
 ],
 [
 "Kaupo Saarmann",
 "Kaupo",
-"Saarmann"
+"Saarmann",
+"EST"
 ],
 [
 "Philip Tšunihhin",
 "Philip",
-"T_unihhin"
-],
-[
-"Reimo Simsalu",
-"Reimo",
-"Simsalu"
+"T_unihhin",
+"EST"
 ],
 [
 "Marcus Aarde",
 "Marcus",
-"Aarde"
+"Aarde",
+"EST"
 ],
 [
-"Maksim Pinchuk",
-"Maksim",
-"Pinchuk"
+"Reimo Simsalu",
+"Reimo",
+"Simsalu",
+"EST"
 ],
 [
 "Artur Okspuu",
 "Artur",
-"Okspuu"
+"Okspuu",
+"EST"
 ],
 [
 "Erki Lehtpuu",
 "Erki",
-"Lehtpuu"
+"Lehtpuu",
+"EST"
+],
+[
+"Maksim Pinchuk",
+"Maksim",
+"Pinchuk",
+"EST"
 ],
 [
 "Georg Grossthal",
 "Georg",
-"Grossthal"
+"Grossthal",
+"EST"
 ],
 [
 "Denis Sokolov",
 "Denis",
-"Sokolov"
-],
-[
-"Tarvo Piip",
-"Tarvo",
-"Piip"
+"Sokolov",
+"EST"
 ],
 [
 "Mattias Marvet",
 "Mattias",
-"Marvet"
+"Marvet",
+"EST"
+],
+[
+"Tarvo Piip",
+"Tarvo",
+"Piip",
+"EST"
 ],
 [
 "Kristjan Kuusik",
 "Kristjan",
-"Kuusik"
+"Kuusik",
+"EST"
 ],
 [
 "Nikita Smirnov",
 "Nikita",
-"Smirnov"
+"Smirnov",
+"EST"
 ],
 [
 "Karl Mihkelson",
 "Karl",
-"Mihkelson"
+"Mihkelson",
+"EST"
 ],
 [
 "Gert Jürgenson",
 "Gert",
-"J_rgenson"
+"J_rgenson",
+"EST"
 ],
 [
 "Roman Kuzemko",
 "Roman",
-"Kuzemko"
+"Kuzemko",
+"EST"
 ],
 [
 "Marko Kurs",
 "Marko",
-"Kurs"
+"Kurs",
+"EST"
 ],
 [
 "Romeo-Rio Riigov",
 "Romeo-Rio",
-"Riigov"
+"Riigov",
+"EST"
 ],
 [
 "Ivo Puhm",
 "Ivo",
-"Puhm"
+"Puhm",
+"EST"
 ],
 [
 "Ilja Ladoškin",
 "Ilja",
-"Lado_kin"
+"Lado_kin",
+"EST"
 ],
 [
 "Agris Stüf",
 "Agris",
-"St_f"
+"St_f",
+"EST"
 ],
 [
 "Karel Kaarna",
 "Karel",
-"Kaarna"
-],
-[
-"Rain Lepikmäe",
-"Rain",
-"Lepikm_e"
+"Kaarna",
+"EST"
 ],
 [
 "Margus Lipsik",
 "Margus",
-"Lipsik"
+"Lipsik",
+"EST"
+],
+[
+"Rain Lepikmäe",
+"Rain",
+"Lepikm_e",
+"EST"
 ],
 [
 "Aleksei Hanin",
 "Aleksei",
-"Hanin"
-],
-[
-"Renar-Ken Riidak",
-"Renar-Ken",
-"Riidak"
+"Hanin",
+"EST"
 ],
 [
 "Timo Kera",
 "Timo",
-"Kera"
+"Kera",
+"EST"
 ],
 [
 "Rommy Pang",
 "Rommy",
-"Pang"
+"Pang",
+"EST"
+],
+[
+"Renar-Ken Riidak",
+"Renar-Ken",
+"Riidak",
+"EST"
 ],
 [
 "Fred Martmaa",
 "Fred",
-"Martmaa"
+"Martmaa",
+"EST"
 ],
 [
 "Harry Ventsel",
 "Harry",
-"Ventsel"
+"Ventsel",
+"EST"
 ],
 [
 "Rauno Rüütel",
 "Rauno",
-"R__tel"
-],
-[
-"Rene Kivila",
-"Rene",
-"Kivila"
-],
-[
-"Ervin Solodilov",
-"Ervin",
-"Solodilov"
+"R__tel",
+"EST"
 ],
 [
 "Kevin Kattai",
 "Kevin",
-"Kattai"
+"Kattai",
+"EST"
+],
+[
+"Rene Kivila",
+"Rene",
+"Kivila",
+"EST"
+],
+[
+"Ervin Solodilov",
+"Ervin",
+"Solodilov",
+"EST"
 ],
 [
 "Matis Pill",
 "Matis",
-"Pill"
+"Pill",
+"EST"
 ],
 [
 "Silver Lätt",
 "Silver",
-"L_tt"
-],
-[
-"Margus Vaher",
-"Margus",
-"Vaher"
-],
-[
-"Rene Pärnpuu",
-"Rene",
-"P_rnpuu"
+"L_tt",
+"EST"
 ],
 [
 "Ilja Kotlov",
 "Ilja",
-"Kotlov"
-],
-[
-"Oleg Sidorov",
-"Oleg",
-"Sidorov"
-],
-[
-"Denis Zheleznyakov",
-"Denis",
-"Zheleznyakov"
+"Kotlov",
+"EST"
 ],
 [
 "Priit Pajumaa",
 "Priit",
-"Pajumaa"
+"Pajumaa",
+"EST"
+],
+[
+"Oleg Sidorov",
+"Oleg",
+"Sidorov",
+"EST"
+],
+[
+"Rene Pärnpuu",
+"Rene",
+"P_rnpuu",
+"EST"
+],
+[
+"Margus Vaher",
+"Margus",
+"Vaher",
+"EST"
+],
+[
+"Denis Zheleznyakov",
+"Denis",
+"Zheleznyakov",
+"EST"
 ],
 [
 "Nils Luhavee",
 "Nils",
-"Luhavee"
+"Luhavee",
+"EST"
 ],
 [
 "Dmitri Tšurakov",
 "Dmitri",
-"T_urakov"
+"T_urakov",
+"EST"
 ],
 [
 "Timo Volmer",
 "Timo",
-"Volmer"
-],
-[
-"Raimond Vatko",
-"Raimond",
-"Vatko"
+"Volmer",
+"EST"
 ],
 [
 "Gunnar Pleer",
 "Gunnar",
-"Pleer"
+"Pleer",
+"EST"
+],
+[
+"Raimond Vatko",
+"Raimond",
+"Vatko",
+"EST"
 ],
 [
 "Kalev-Johannes Ruus",
 "Kalev-Johannes",
-"Ruus"
+"Ruus",
+"EST"
 ],
 [
-"Marek Jänesmäe",
-"Marek",
-"J_nesm_e"
+"Māris Volajs",
+"M_ris",
+"Volajs",
+"LAT"
+],
+[
+"Rodions Judins",
+"Rodions",
+"Judins",
+"LAT"
+],
+[
+"Māris Vartiks",
+"M_ris",
+"Vartiks",
+"LAT"
+],
+[
+"Vitālijs Špaks",
+"Vit_lijs",
+"_paks",
+"LAT"
+],
+[
+"Aleksejs Mališevs",
+"Aleksejs",
+"Mali_evs",
+"LAT"
+],
+[
+"Antons Lopateckis",
+"Antons",
+"Lopateckis",
+"LAT"
+],
+[
+"Maksims Dragans",
+"Maksims",
+"Dragans",
+"LAT"
+],
+[
+"Aleksandrs Horsuns",
+"Aleksandrs",
+"Horsuns",
+"LAT"
+],
+[
+"Reinis Doniņš",
+"Reinis",
+"Doni__",
+"LAT"
+],
+[
+"Pēteris Ermansons",
+"P_teris",
+"Ermansons",
+"LAT"
+],
+[
+"Deniels Zakirovs",
+"Deniels",
+"Zakirovs",
+"LAT"
+],
+[
+"Anna Prisjažņuka",
+"Anna",
+"Prisja__uka",
+"LAT"
+],
+[
+"Artūrs Ķeņģis",
+"Art_rs",
+"_e__is",
+"LAT"
+],
+[
+"Ralfs Jurševskis",
+"Ralfs",
+"Jur_evskis",
+"LAT"
+],
+[
+"Guntars Timermanis",
+"Guntars",
+"Timermanis",
+"LAT"
+],
+[
+"Ģirts Aivars",
+"_irts",
+"Aivars",
+"LAT"
+],
+[
+"Artūrs Pētersons",
+"Art_rs",
+"P_tersons",
+"LAT"
+],
+[
+"Ernests Zveja",
+"Ernests",
+"Zveja",
+"LAT"
+],
+[
+"Artūrs Prokopovičs",
+"Art_rs",
+"Prokopovi_s",
+"LAT"
+],
+[
+"Aivars Reinbergs",
+"Aivars",
+"Reinbergs",
+"LAT"
+],
+[
+"Dainis Dundurs",
+"Dainis",
+"Dundurs",
+"LAT"
+],
+[
+"Ivo Ulmanis",
+"Ivo",
+"Ulmanis",
+"LAT"
+],
+[
+"Vladislavs Beļkovs",
+"Vladislavs",
+"Be_kovs",
+"LAT"
+],
+[
+"Kristofers Darbi",
+"Kristofers",
+"Darbi",
+"LAT"
+],
+[
+"Niklāvs Jakobijs",
+"Nikl_vs",
+"Jakobijs",
+"LAT"
+],
+[
+"Ivo Šmits",
+"Ivo",
+"_mits",
+"LAT"
+],
+[
+"Igors Kačanovs",
+"Igors",
+"Ka_anovs",
+"LAT"
+],
+[
+"Dmitrijs Naļivko",
+"Dmitrijs",
+"Na_ivko",
+"LAT"
+],
+[
+"Raimonds Lapacinskis",
+"Raimonds",
+"Lapacinskis",
+"LAT"
+],
+[
+"Genādijs Kaminskis",
+"Gen_dijs",
+"Kaminskis",
+"LAT"
+],
+[
+"Oskars Teivāns",
+"Oskars",
+"Teiv_ns",
+"LAT"
+],
+[
+"Mārtiņš Rūsis",
+"M_rti__",
+"R_sis",
+"LAT"
+],
+[
+"Artūrs Ļannijs",
+"Art_rs",
+"_annijs",
+"LAT"
+],
+[
+"Vadims Jemeļjanovs",
+"Vadims",
+"Jeme_janovs",
+"LAT"
+],
+[
+"Artūrs Neilands",
+"Art_rs",
+"Neilands",
+"LAT"
+],
+[
+"Krišjānis Vallers",
+"Kri_j_nis",
+"Vallers",
+"LAT"
+],
+[
+"Aleksejs Grigoļunovičs",
+"Aleksejs",
+"Grigo_unovi_s",
+"LAT"
+],
+[
+"Oļegs Demjanovs",
+"O_egs",
+"Demjanovs",
+"LAT"
+],
+[
+"Oskars Rolovs",
+"Oskars",
+"Rolovs",
+"LAT"
+],
+[
+"Antons Jevdokimenko",
+"Antons",
+"Jevdokimenko",
+"LAT"
+],
+[
+"Jānis Ēvele",
+"J_nis",
+"_vele",
+"LAT"
+],
+[
+"Raitis Ozoliņš",
+"Raitis",
+"Ozoli__",
+"LAT"
+],
+[
+"Deniss Gindins",
+"Deniss",
+"Gindins",
+"LAT"
+],
+[
+"Areks Dzintars",
+"Areks",
+"Dzintars",
+"LAT"
+],
+[
+"Voldemārs Aleksandrs",
+"Voldem_rs",
+"Aleksandrs",
+"LAT"
+],
+[
+"Edgars Šudjajevs",
+"Edgars",
+"_udjajevs",
+"LAT"
+],
+[
+"Žanis Gudriķis",
+"_anis",
+"Gudri_is",
+"LAT"
+],
+[
+"Normunds Gutkis",
+"Normunds",
+"Gutkis",
+"LAT"
+],
+[
+"Artjoms Sutjagins",
+"Artjoms",
+"Sutjagins",
+"LAT"
+],
+[
+"Andrejs Bulis",
+"Andrejs",
+"Bulis",
+"LAT"
+],
+[
+"Guntars Grīnums",
+"Guntars",
+"Gr_nums",
+"LAT"
+],
+[
+"Oskars Siliņš",
+"Oskars",
+"Sili__",
+"LAT"
+],
+[
+"Matīss Kūla",
+"Mat_ss",
+"K_la",
+"LAT"
+],
+[
+"Gatis Bērziņš",
+"Gatis",
+"B_rzi__",
+"LAT"
+],
+[
+"Rodions Trifanovs",
+"Rodions",
+"Trifanovs",
+"LAT"
+],
+[
+"Artjoms Blohins",
+"Artjoms",
+"Blohins",
+"LAT"
+],
+[
+"Stanislavs Skribāns",
+"Stanislavs",
+"Skrib_ns",
+"LAT"
+],
+[
+"Kaspars Krēķis",
+"Kaspars",
+"Kr__is",
+"LAT"
+],
+[
+"Arnis Legzdiņš",
+"Arnis",
+"Legzdi__",
+"LAT"
+],
+[
+"Guntis Reteris",
+"Guntis",
+"Reteris",
+"LAT"
+],
+[
+"Edvīns Piļka",
+"Edv_ns",
+"Pi_ka",
+"LAT"
+],
+[
+"Germans Škutans",
+"Germans",
+"_kutans",
+"LAT"
+],
+[
+"Artis Bārtulis",
+"Artis",
+"B_rtulis",
+"LAT"
+],
+[
+"Kaspars Dimants",
+"Kaspars",
+"Dimants",
+"LAT"
+],
+[
+"Kārlis Vīksna",
+"K_rlis",
+"V_ksna",
+"LAT"
+],
+[
+"Česlavs Beļskis",
+"_eslavs",
+"Be_skis",
+"LAT"
+],
+[
+"Jānis Baldis",
+"J_nis",
+"Baldis",
+"LAT"
+],
+[
+"Jānis Kaugurs",
+"J_nis",
+"Kaugurs",
+"LAT"
+],
+[
+"Artūrs Dučko",
+"Art_rs",
+"Du_ko",
+"LAT"
+],
+[
+"Eduards Voļegovs",
+"Eduards",
+"Vo_egovs",
+"LAT"
+],
+[
+"Ernests Rimševics",
+"Ernests",
+"Rim_evics",
+"LAT"
+],
+[
+"Artūrs Klindžāns",
+"Art_rs",
+"Klind__ns",
+"LAT"
+],
+[
+"Aleksandrs Sadovskis",
+"Aleksandrs",
+"Sadovskis",
+"LAT"
+],
+[
+"Vitālijs Sozontovs",
+"Vit_lijs",
+"Sozontovs",
+"LAT"
+],
+[
+"Aleksandrs Kučmins",
+"Aleksandrs",
+"Ku_mins",
+"LAT"
+],
+[
+"Rūdolfs Zvaigzne",
+"R_dolfs",
+"Zvaigzne",
+"LAT"
+],
+[
+"Kaspars Turks",
+"Kaspars",
+"Turks",
+"LAT"
+],
+[
+"Ojārs Blezūrs",
+"Oj_rs",
+"Blez_rs",
+"LAT"
+],
+[
+"Gatis Taube",
+"Gatis",
+"Taube",
+"LAT"
+],
+[
+"Rihards Švarcs",
+"Rihards",
+"_varcs",
+"LAT"
+],
+[
+"Pijus Labutis",
+"Pijus",
+"Labutis",
+"LIT"
+],
+[
+"Ąžuolas Tadaravičius",
+"__uolas",
+"Tadaravi_ius",
+"LIT"
+],
+[
+"Kęstutis Žadeikis",
+"K_stutis",
+"_adeikis",
+"LIT"
+],
+[
+"Jokūbas Silantjevas",
+"Jok_bas",
+"Silantjevas",
+"LIT"
+],
+[
+"Paulius Giedraitis",
+"Paulius",
+"Giedraitis",
+"LIT"
+],
+[
+"Martynas Aleksonis",
+"Martynas",
+"Aleksonis",
+"LIT"
+],
+[
+"Kasparas Budnikas",
+"Kasparas",
+"Budnikas",
+"LIT"
+],
+[
+"Vilius Schulte-Ebbert",
+"Vilius",
+"Schulte-Ebbert",
+"LIT"
+],
+[
+"Aleksandr Isajenko",
+"Aleksandr",
+"Isajenko",
+"LIT"
+],
+[
+"Eimantas Shveikauskas",
+"Eimantas",
+"Shveikauskas",
+"LIT"
+],
+[
+"Mindaugas Šalkauskas",
+"Mindaugas",
+"_alkauskas",
+"LIT"
+],
+[
+"Marius Ganusauskas",
+"Marius",
+"Ganusauskas",
+"LIT"
+],
+[
+"Marius Jofe",
+"Marius",
+"Jofe",
+"LIT"
+],
+[
+"Saulius Vaitukaitis",
+"Saulius",
+"Vaitukaitis",
+"LIT"
+],
+[
+"Mindaugas Gedvygas",
+"Mindaugas",
+"Gedvygas",
+"LIT"
+],
+[
+"Tadas Andrejevas",
+"Tadas",
+"Andrejevas",
+"LIT"
+],
+[
+"Paulius Tamkevičius",
+"Paulius",
+"Tamkevi_ius",
+"LIT"
+],
+[
+"Konstantin Afanasjev",
+"Konstantin",
+"Afanasjev",
+"LIT"
+],
+[
+"Daumantas Dieninis",
+"Daumantas",
+"Dieninis",
+"LIT"
+],
+[
+"Domas Mineikis",
+"Domas",
+"Mineikis",
+"LIT"
+],
+[
+"Rytis Kavaliauskas",
+"Rytis",
+"Kavaliauskas",
+"LIT"
+],
+[
+"Deividas Daugėla",
+"Deividas",
+"Daug_la",
+"LIT"
+],
+[
+"Audrius Michelkevičius",
+"Audrius",
+"Michelkevi_ius",
+"LIT"
+],
+[
+"Žilvinas Cemnolonskis",
+"_ilvinas",
+"Cemnolonskis",
+"LIT"
+],
+[
+"Eiminas Bulaitis",
+"Eiminas",
+"Bulaitis",
+"LIT"
+],
+[
+"Robertas Kudlis",
+"Robertas",
+"Kudlis",
+"LIT"
+],
+[
+"Lukas Mačiulis",
+"Lukas",
+"Ma_iulis",
+"LIT"
+],
+[
+"Leonas Mončiunskas",
+"Leonas",
+"Mon_iunskas",
+"LIT"
+],
+[
+"Augustinas Katelė",
+"Augustinas",
+"Katel_",
+"LIT"
+],
+[
+"Mantas Nedzvieckas",
+"Mantas",
+"Nedzvieckas",
+"LIT"
+],
+[
+"Marius Šiaudkulis",
+"Marius",
+"_iaudkulis",
+"LIT"
+],
+[
+"Marius Kirilinas",
+"Marius",
+"Kirilinas",
+"LIT"
+],
+[
+"Justinas Bauža",
+"Justinas",
+"Bau_a",
+"LIT"
+],
+[
+"Nerijus Blazhevichius",
+"Nerijus",
+"Blazhevichius",
+"LIT"
+],
+[
+"Tadas Čiapas",
+"Tadas",
+"_iapas",
+"LIT"
+],
+[
+"Aidas Kasperaitis",
+"Aidas",
+"Kasperaitis",
+"LIT"
+],
+[
+"Rokas Grikšelis",
+"Rokas",
+"Grik_elis",
+"LIT"
+],
+[
+"Justas Jelinskas",
+"Justas",
+"Jelinskas",
+"LIT"
+],
+[
+"Benas Astrauskas",
+"Benas",
+"Astrauskas",
+"LIT"
+],
+[
+"Tomas Safonovas",
+"Tomas",
+"Safonovas",
+"LIT"
+],
+[
+"Vilius Varanka",
+"Vilius",
+"Varanka",
+"LIT"
+],
+[
+"Andrej Maksimov",
+"Andrej",
+"Maksimov",
+"LIT"
+],
+[
+"Naglis Gaulė",
+"Naglis",
+"Gaul_",
+"LIT"
+],
+[
+"Deividas Jurkevičius",
+"Deividas",
+"Jurkevi_ius",
+"LIT"
+],
+[
+"Evaldas Juknevičius",
+"Evaldas",
+"Juknevi_ius",
+"LIT"
+],
+[
+"Henrikas Strolis",
+"Henrikas",
+"Strolis",
+"LIT"
+],
+[
+"Andrius Stonis",
+"Andrius",
+"Stonis",
+"LIT"
+],
+[
+"Arnoldas Vaichiulis",
+"Arnoldas",
+"Vaichiulis",
+"LIT"
+],
+[
+"Tadas Pocius",
+"Tadas",
+"Pocius",
+"LIT"
+],
+[
+"Gintaras Petrovas",
+"Gintaras",
+"Petrovas",
+"LIT"
+],
+[
+"Justas Balčiūnas",
+"Justas",
+"Bal_i_nas",
+"LIT"
+],
+[
+"Nikola Lukašikas",
+"Nikola",
+"Luka_ikas",
+"LIT"
+],
+[
+"Rimvydas Piškinas",
+"Rimvydas",
+"Pi_kinas",
+"LIT"
+],
+[
+"Tomas Valiūnas",
+"Tomas",
+"Vali_nas",
+"LIT"
+],
+[
+"Tadas Sabaliauskis",
+"Tadas",
+"Sabaliauskis",
+"LIT"
+],
+[
+"Andrius Gurklys",
+"Andrius",
+"Gurklys",
+"LIT"
+],
+[
+"Tatjana Vaitkienė",
+"Tatjana",
+"Vaitkien_",
+"LIT"
+],
+[
+"Nomen Nescio",
+"Nomen",
+"Nescio",
+"LIT"
+],
+[
+"Arsenij Ronzyn",
+"Arsenij",
+"Ronzyn",
+"LIT"
+],
+[
+"Povilas Toliušis",
+"Povilas",
+"Toliu_is",
+"LIT"
+],
+[
+"Donatas Račius",
+"Donatas",
+"Ra_ius",
+"LIT"
+],
+[
+"Edvardas Andriuška",
+"Edvardas",
+"Andriu_ka",
+"LIT"
+],
+[
+"Nerijus Paškevičius",
+"Nerijus",
+"Pa_kevi_ius",
+"LIT"
+],
+[
+"Gintaras Sulžickas",
+"Gintaras",
+"Sul_ickas",
+"LIT"
+],
+[
+"Nerijus Blažys",
+"Nerijus",
+"Bla_ys",
+"LIT"
+],
+[
+"Dainius Vidžiūnas",
+"Dainius",
+"Vid_i_nas",
+"LIT"
+],
+[
+"Kristupas Blažys",
+"Kristupas",
+"Bla_ys",
+"LIT"
+],
+[
+"Remigijus Kavalnis",
+"Remigijus",
+"Kavalnis",
+"LIT"
+],
+[
+"Žilvinas Varnelis",
+"_ilvinas",
+"Varnelis",
+"LIT"
+],
+[
+"Vytautas Sveikata",
+"Vytautas",
+"Sveikata",
+"LIT"
+],
+[
+"Edvinas Urbietis",
+"Edvinas",
+"Urbietis",
+"LIT"
+],
+[
+"Arnas Kutra",
+"Arnas",
+"Kutra",
+"LIT"
+],
+[
+"Edgaras Jurelevičius",
+"Edgaras",
+"Jurelevi_ius",
+"LIT"
+],
+[
+"Vladimiras Liaskovskis",
+"Vladimiras",
+"Liaskovskis",
+"LIT"
+],
+[
+"Gintautas Danilevičius",
+"Gintautas",
+"Danilevi_ius",
+"LIT"
+],
+[
+"Arvydas Gitenis",
+"Arvydas",
+"Gitenis",
+"LIT"
+],
+[
+"Simona Milisauskaite",
+"Simona",
+"Milisauskaite",
+"LIT"
+],
+[
+"Tomas Reinertas",
+"Tomas",
+"Reinertas",
+"LIT"
+],
+[
+"Erikas Venclovas",
+"Erikas",
+"Venclovas",
+"LIT"
+],
+[
+"Nerijus Benevičius",
+"Nerijus",
+"Benevi_ius",
+"LIT"
+],
+[
+"Joshua Filler",
+"Joshua",
+"Filler",
+"GER"
+],
+[
+"Moritz Neuhausen",
+"Moritz",
+"Neuhausen",
+"GER"
+],
+[
+"Raphael Wahl",
+"Raphael",
+"Wahl",
+"GER"
+],
+[
+"Tobias Bongers",
+"Tobias",
+"Bongers",
+"GER"
+],
+[
+"Stefan Kasper",
+"Stefan",
+"Kasper",
+"GER"
+],
+[
+"Yuma Dörner",
+"Yuma",
+"D_rner",
+"GER"
+],
+[
+"Marco Spitzky",
+"Marco",
+"Spitzky",
+"GER"
+],
+[
+"Sebastian Ludwig",
+"Sebastian",
+"Ludwig",
+"GER"
+],
+[
+"Juri Pisklov",
+"Juri",
+"Pisklov",
+"GER"
+],
+[
+"Stefan Nölle",
+"Stefan",
+"N_lle",
+"GER"
+],
+[
+"Ralf Souquet",
+"Ralf",
+"Souquet",
+"GER"
+],
+[
+"Felix Vogel",
+"Felix",
+"Vogel",
+"GER"
+],
+[
+"Lars Kuckherm",
+"Lars",
+"Kuckherm",
+"GER"
+],
+[
+"Dennis Laszkowski",
+"Dennis",
+"Laszkowski",
+"GER"
+],
+[
+"Luca Menn",
+"Luca",
+"Menn",
+"GER"
+],
+[
+"Tim Goergen",
+"Tim",
+"Goergen",
+"GER"
+],
+[
+"Jörn Kaplan",
+"J_rn",
+"Kaplan",
+"GER"
+],
+[
+"Ricardo Gutjahr",
+"Ricardo",
+"Gutjahr",
+"GER"
+],
+[
+"Can Salim",
+"Can",
+"Salim",
+"GER"
+],
+[
+"Tommi Luettich",
+"Tommi",
+"Luettich",
+"GER"
+],
+[
+"Niklas Dohr",
+"Niklas",
+"Dohr",
+"GER"
+],
+[
+"Oliver Ortmann",
+"Oliver",
+"Ortmann",
+"GER"
+],
+[
+"Christoph Reintjes",
+"Christoph",
+"Reintjes",
+"GER"
+],
+[
+"Benjamin Baier",
+"Benjamin",
+"Baier",
+"GER"
+],
+[
+"Duy Hai Dinh",
+"Duy Hai",
+"Dinh",
+"GER"
+],
+[
+"Carsten \"Calle\" Becker",
+"Carsten _Calle_",
+"Becker",
+"GER"
+],
+[
+"Sebastian Staab",
+"Sebastian",
+"Staab",
+"GER"
+],
+[
+"Hermann Hoyh",
+"Hermann",
+"Hoyh",
+"GER"
+],
+[
+"Reiner Wirsbitzki",
+"Reiner",
+"Wirsbitzki",
+"GER"
+],
+[
+"Carsten Becker",
+"Carsten",
+"Becker",
+"GER"
+],
+[
+"Eric Mattern",
+"Eric",
+"Mattern",
+"GER"
+],
+[
+"Armin Mahmoudi",
+"Armin",
+"Mahmoudi",
+"GER"
+],
+[
+"Mehmet Cankurt",
+"Mehmet",
+"Cankurt",
+"GER"
+],
+[
+"Marco Dorenburg",
+"Marco",
+"Dorenburg",
+"GER"
+],
+[
+"Andre Lackner",
+"Andre",
+"Lackner",
+"GER"
+],
+[
+"Mario Stahl",
+"Mario",
+"Stahl",
+"GER"
+],
+[
+"Boris Ivanovski",
+"Boris",
+"Ivanovski",
+"GER"
+],
+[
+"Ugur Türkü",
+"Ugur",
+"T_rk_",
+"GER"
+],
+[
+"Tobias Hoiss",
+"Tobias",
+"Hoiss",
+"GER"
+],
+[
+"Mirco Schöneshöfer",
+"Mirco",
+"Sch_nesh_fer",
+"GER"
+],
+[
+"Fabian Breuer",
+"Fabian",
+"Breuer",
+"GER"
+],
+[
+"David Vu",
+"David",
+"Vu",
+"GER"
+],
+[
+"Clemens Philippen",
+"Clemens",
+"Philippen",
+"GER"
+],
+[
+"Johannes Halbinger",
+"Johannes",
+"Halbinger",
+"GER"
+],
+[
+"Ralph Pfeiffer",
+"Ralph",
+"Pfeiffer",
+"GER"
+],
+[
+"Sascha-Andrej Tege",
+"Sascha-Andrej",
+"Tege",
+"GER"
+],
+[
+"Valery Kuloyants",
+"Valery",
+"Kuloyants",
+"GER"
+],
+[
+"Fabian Grube",
+"Fabian",
+"Grube",
+"GER"
+],
+[
+"Sven Pauritsch",
+"Sven",
+"Pauritsch",
+"GER"
+],
+[
+"Andreas Daniel",
+"Andreas",
+"Daniel",
+"GER"
+],
+[
+"Matthias Hardtke",
+"Matthias",
+"Hardtke",
+"GER"
+],
+[
+"Marcel Rossow",
+"Marcel",
+"Rossow",
+"GER"
+],
+[
+"Kevin Schiller",
+"Kevin",
+"Schiller",
+"GER"
+],
+[
+"Harald Stolka",
+"Harald",
+"Stolka",
+"GER"
+],
+[
+"Melis Pogossjan",
+"Melis",
+"Pogossjan",
+"GER"
+],
+[
+"Dennis \"Huggy Wuggy\" Waldecker",
+"Dennis",
+"_Huggy Wuggy_ Waldecker",
+"GER"
+],
+[
+"Pia Filler",
+"Pia",
+"Filler",
+"GER"
+],
+[
+"Jan Wolf",
+"Jan",
+"Wolf",
+"GER"
+],
+[
+"Hannes Stiller",
+"Hannes",
+"Stiller",
+"GER"
+],
+[
+"Jannik Schmitt",
+"Jannik",
+"Schmitt",
+"GER"
+],
+[
+"Martin Steinlage",
+"Martin",
+"Steinlage",
+"GER"
+],
+[
+"Jonas Romano",
+"Jonas",
+"Romano",
+"GER"
+],
+[
+"Markus Kamuf",
+"Markus",
+"Kamuf",
+"GER"
+],
+[
+"Andre Wansner",
+"Andre",
+"Wansner",
+"GER"
+],
+[
+"Johannes Schmitt",
+"Johannes",
+"Schmitt",
+"GER"
+],
+[
+"Nicolas Ottermann",
+"Nicolas",
+"Ottermann",
+"GER"
+],
+[
+"Pascal Bruckmann",
+"Pascal",
+"Bruckmann",
+"GER"
+],
+[
+"Alexander Stöhr",
+"Alexander",
+"St_hr",
+"GER"
+],
+[
+"Ina Kaplan",
+"Ina",
+"Kaplan",
+"GER"
+],
+[
+"Tristan Ananias",
+"Tristan",
+"Ananias",
+"GER"
+],
+[
+"Dennis Braun",
+"Dennis",
+"Braun",
+"GER"
+],
+[
+"Volkan Altin",
+"Volkan",
+"Altin",
+"GER"
+],
+[
+"Samer Alkareemawi",
+"Samer",
+"Alkareemawi",
+"GER"
+],
+[
+"Nino Andreuzzi",
+"Nino",
+"Andreuzzi",
+"GER"
+],
+[
+"Erik Köhler",
+"Erik",
+"K_hler",
+"GER"
+],
+[
+"Christian Fröhlich",
+"Christian",
+"Fr_hlich",
+"GER"
+],
+[
+"Nikko Springer",
+"Nikko",
+"Springer",
+"GER"
+],
+[
+"Andreas Schroff",
+"Andreas",
+"Schroff",
+"GER"
+],
+[
+"Florian Müzel",
+"Florian",
+"M_zel",
+"GER"
+],
+[
+"Marcel Nottebaum",
+"Marcel",
+"Nottebaum",
+"GER"
+],
+[
+"Patrick Ruhnow",
+"Patrick",
+"Ruhnow",
+"GER"
+],
+[
+"Dennis Stadler",
+"Dennis",
+"Stadler",
+"GER"
+],
+[
+"Daniel Schwerdtfeger",
+"Daniel",
+"Schwerdtfeger",
+"GER"
+],
+[
+"Marcel Kosta",
+"Marcel",
+"Kosta",
+"GER"
+],
+[
+"Martin Lukas",
+"Martin",
+"Lukas",
+"GER"
+],
+[
+"Oliver Hartl",
+"Oliver",
+"Hartl",
+"GER"
+],
+[
+"Stefan Duttlinger",
+"Stefan",
+"Duttlinger",
+"GER"
+],
+[
+"Sascha Rath",
+"Sascha",
+"Rath",
+"GER"
+],
+[
+"Dennis Jansen",
+"Dennis",
+"Jansen",
+"GER"
+],
+[
+"Finn Böge",
+"Finn",
+"B_ge",
+"GER"
+],
+[
+"Benedikt Hort",
+"Benedikt",
+"Hort",
+"GER"
+],
+[
+"Marcel Nicolai",
+"Marcel",
+"Nicolai",
+"GER"
+],
+[
+"Martin Poguntke",
+"Martin",
+"Poguntke",
+"GER"
+],
+[
+"Alexander Hartl",
+"Alexander",
+"Hartl",
+"GER"
+],
+[
+"Geronimo Hornung",
+"Geronimo",
+"Hornung",
+"GER"
+],
+[
+"Meric Reshat",
+"Meric",
+"Reshat",
+"GER"
+],
+[
+"Johann Bollhorst",
+"Johann",
+"Bollhorst",
+"GER"
+],
+[
+"Michael Lisso",
+"Michael",
+"Lisso",
+"GER"
+],
+[
+"Jörg Rother",
+"J_rg",
+"Rother",
+"GER"
+],
+[
+"Martin Röser",
+"Martin",
+"R_ser",
+"GER"
 ]
 ],
-"note": "Estonian players searched on DigitalPool by name (top 80 by rating with 300+ racks, 27 Nov 2026), plus anyone with an Estonian flag"
+"note": "Players searched on DigitalPool by name: top players by rating with 300+ racks (Estonia 80, Latvia 80, Lithuania 80, Germany 100; 29 Nov 2026), plus anyone with one of these flags"
 }

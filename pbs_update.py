@@ -15,6 +15,10 @@ Set-format matches (race to 4 per set) are split: EVERY SET IS ONE ROW (one
   - Anything else that does not add up is kept with flag "bad" (not to be used).
 Plain races (e.g. 8-ball race to 8) are one row as usual.
 
+New events are also found automatically (30 Nov 2026): CueScore's public tournament list of the last
+DISCOVER_DAYS days is scanned for owner "probilliardseries"; found ids are kept in the data file
+("discovered") next to the ones in pbs_ids.json, so the monthly website check is only a safety net.
+
 Run: python pbs_update.py            (adds new IDs, re-reads events ended in the last 60 days)
      python pbs_update.py --all      (re-reads everything)
 """
@@ -32,6 +36,8 @@ FIXES_FILE = "pbs_fixes.json"   # manual corrections: {matchId: {setNo: [a, b] |
 OUT = os.path.join("data", "pbs_data.json.gz")
 DELAY = float(os.environ.get("PBS_DELAY", 8))  # seconds between requests (CueScore robots.txt crawl-delay)
 RECENT_DAYS = 60
+DISCOVER_DAYS = 21
+LIST = "https://api.cuescore.com/tournaments/?from={}&to={}&offset={}"
 GAMES = {"8-Ball", "9-Ball", "10-Ball"}
 NOT_SINGLES = ("double", "mixed", "team", "pocket", "bank", "straight", "14.1", "scotch")
 
@@ -51,6 +57,25 @@ def fetch(tid):
     req = urllib.request.Request(API.format(tid), headers={"User-Agent": "pool-rating-collector/1.0"})
     with urllib.request.urlopen(req, timeout=120) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+def discover(now):
+    """PBS events in CueScore's public list of the last DISCOVER_DAYS days (owner probilliardseries)."""
+    a, b = (now - timedelta(days=DISCOVER_DAYS)).date().isoformat(), (now + timedelta(days=1)).date().isoformat()
+    found, off = [], 0
+    while True:
+        req = urllib.request.Request(LIST.format(a, b, off), headers={"User-Agent": "pool-rating-collector/1.0"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            j = json.loads(r.read().decode("utf-8"))
+        for it in j.get("items", []):
+            if ((it.get("owner") or {}).get("stub") or "") == "probilliardseries":
+                name = it.get("name") or ""
+                e = {"id": it["tournamentId"], "path": "auto/" + name}
+                if any(w in name.lower() for w in NOT_SINGLES): e["skip"] = True
+                found.append(e)
+        if not j.get("hasMore"): break
+        off = j["nextOffset"]; time.sleep(1.5)
+    return found
 
 
 def player(p):
@@ -231,11 +256,22 @@ def main():
     if os.path.exists(FIXES_FILE):
         FIXES = json.load(open(FIXES_FILE, encoding="utf-8")).get("fixes", {})
     ids = json.load(open(IDS_FILE, encoding="utf-8"))["events"]
-    old = {}
-    if os.path.exists(OUT) and not full:
+    old, discovered = {}, []
+    if os.path.exists(OUT):
         with gzip.open(OUT, "rt", encoding="utf-8") as f:
-            old = {e["id"]: e for e in json.load(f).get("events", [])}
+            prev_data = json.load(f)
+        discovered = prev_data.get("discovered", [])
+        if not full: old = {e["id"]: e for e in prev_data.get("events", [])}
     now = datetime.now(timezone.utc)
+    try:
+        known = {e["id"] for e in ids} | {e["id"] for e in discovered}
+        fresh = [e for e in discover(now) if e["id"] not in known]
+        discovered += fresh
+        if fresh: print("Found in CueScore's list: " + ", ".join(f"{e['id']} {e['path'][5:]}" + (" (skip)" if e.get("skip") else "") for e in fresh))
+    except Exception as e:
+        print(f"CueScore list not readable ({e}); using known ids only")
+    known_ids = {e["id"] for e in ids}
+    ids = ids + [e for e in discovered if e["id"] not in known_ids]
     events, new, reread, failed = [], [], [], []
     first = True
     for entry in ids:
@@ -264,14 +300,14 @@ def main():
             continue
         (new if prev is None else reread).append(f"{tid} {ev['name']}")
         events.append(ev)
-    data = {"collected": now.isoformat(timespec="seconds"), "source": "CueScore API, PBS tournaments from pbs_ids.json",
-            "format": FORMAT, "events": events}
+    data = {"collected": now.isoformat(timespec="seconds"), "source": "CueScore API, PBS tournaments from pbs_ids.json and found in CueScore's list",
+            "format": FORMAT, "events": events, "discovered": discovered}
     os.makedirs("data", exist_ok=True)
     before = None
     if os.path.exists(OUT):
         with gzip.open(OUT, "rt", encoding="utf-8") as f:
-            before = json.dumps(json.load(f).get("events"), sort_keys=True)
-    changed = before != json.dumps(events, sort_keys=True)
+            b = json.load(f); before = json.dumps([b.get("events"), b.get("discovered", [])], sort_keys=True)
+    changed = before != json.dumps([events, discovered], sort_keys=True)
     if changed:
         with gzip.open(OUT, "wt", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

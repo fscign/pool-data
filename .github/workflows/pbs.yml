@@ -1,9 +1,10 @@
-# Predator Pro Billiard Series. Runs weekly (late corrections of events from the last 60 days), right after
+# Predator Pro Billiard Series. Runs daily (finds new PBS events in CueScore's list; late corrections of events from
+# the last 60 days; daily since 30 Nov 2026, was Mondays), right after
 # pbs_ids.json changes (new event ids, added by the monthly check), and by hand ("Re-read all" after a rule change).
 name: PBS
 on:
   schedule:
-    - cron: '49 1 * * 1'   # Mondays 01:49 UTC
+    - cron: '49 1 * * *'   # daily 01:49 UTC
   push:
     branches: [main]
     paths: [pbs_ids.json, pbs_fixes.json]

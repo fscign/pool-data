@@ -59,6 +59,16 @@
     {"id": 89139847, "path": "2026-vietnam/womens-open"},
     {"id": 89957176, "path": "2026-bali/mens-open"},
     {"id": 89957104, "path": "2026-bali/womens-9-ball-world-championship"},
-    {"id": 89937874, "path": "2026-bali/mens-doubles-world-championship", "skip": true}
+    {"id": 89937874, "path": "2026-bali/mens-doubles-world-championship", "skip": true},
+    {"id": 93382594, "path": "2026-san-antonio/mens-open"},
+    {"id": 93382861, "path": "2026-san-antonio/womens-open"},
+    {"id": 93382867, "path": "2026-san-antonio/wheelchair-open"},
+    {"id": 93382744, "path": "2026-san-antonio/mixed-doubles-open", "skip": true},
+    {"id": 93382480, "path": "2026-san-antonio/junior-10-ball-wc-u17"},
+    {"id": 93382456, "path": "2026-san-antonio/junior-10-ball-wc-girls"},
+    {"id": 93382516, "path": "2026-san-antonio/junior-10-ball-wc-u19"},
+    {"id": 93381424, "path": "2026-san-antonio/junior-9-ball-wc-u17"},
+    {"id": 93381991, "path": "2026-san-antonio/junior-9-ball-wc-u19"},
+    {"id": 93381994, "path": "2026-san-antonio/junior-9-ball-wc-girls"}
   ]
 }

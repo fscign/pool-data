@@ -69,6 +69,8 @@
     {"id": 93382516, "path": "2026-san-antonio/junior-10-ball-wc-u19"},
     {"id": 93381424, "path": "2026-san-antonio/junior-9-ball-wc-u17"},
     {"id": 93381991, "path": "2026-san-antonio/junior-9-ball-wc-u19"},
-    {"id": 93381994, "path": "2026-san-antonio/junior-9-ball-wc-girls"}
+    {"id": 93381994, "path": "2026-san-antonio/junior-9-ball-wc-girls"},
+    {"id": 77297263, "path": "2026-las-vegas/teams-world-championship", "skip": true},
+    {"id": 85505560, "path": "2026-rome/10-ball-world-championship"}
   ]
 }

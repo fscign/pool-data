@@ -61,6 +61,9 @@ def handicap(j):
     h = j.get('handicap')
     if h and (len(h) > 0 if isinstance(h, (list, dict)) else True): return 1
     desc = html.unescape(re.sub(r'<[^>]+>', ' ', j.get('description') or ''))
+    # "ilma HCP-ta", "no handicap", "bez handikepa", "ohne Vorgabe" mean the opposite (Break & Run 9-ball 2026 vol.2, 3 Dec 2026)
+    desc = re.sub(r'\b(ilma|without|no|non|not|bez|ohne|ilman|utan|uden|uten|sin|be|zonder|nėra|nav|ei ole)[\s:-]*(a\s+)?(hcp|handi\w*|hendi\w*|vorgabe)\w*', ' ', desc, flags=re.I)
+    desc = re.sub(r'(hcp|handi\w*|hendi\w*|vorgabe)[\s:-]*(no|nein|ei|ne|nėra|none|off)\b', ' ', desc, flags=re.I)
     return 1 if re.search(r'handi|hcp|hendi|vorgabe', desc, re.I) else 0
 
 def fetch(tid):

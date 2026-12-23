@@ -49,6 +49,8 @@ HILL_HILL = re.compile(r'hill\s*hill', re.I)
 # Lithuanian club leagues played with handicap in every edition, not always written in the description (Aleksandrs 23 Dec 2026):
 # Uptown billiards lyga (Kaunas) and ENTRY Lyga. The federation's A and B leagues are other events and count.
 LT_CLUB_LEAGUE = re.compile(r'^\s*(?:uptown billiards|entry) lyga\b', re.I)
+# Black Ball (Klaipėda) Christmas and "Jūreiviška kepurė" events: strong players may be asked to give a head start (Aleksandrs 23 Dec 2026)
+LT_MAYBE = re.compile(r'kalėdinis black ball|jūreivišk\w* kepur', re.I)
 
 
 def name_handicap(name, organizer='', date=None):
@@ -58,6 +60,8 @@ def name_handicap(name, organizer='', date=None):
         return 'handicap (Hill Hill Monday event)'
     if LT_CLUB_LEAGUE.search(name or ''):
         return 'handicap (Uptown lyga or ENTRY Lyga)'
+    if LT_MAYBE.search(name or ''):
+        return 'possible handicap (Black Ball Christmas or Jūreiviška kepurė)'
     return None
 
 

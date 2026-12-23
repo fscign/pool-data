@@ -61,10 +61,21 @@ def handicap(j):
     h = j.get('handicap')
     if h and (len(h) > 0 if isinstance(h, (list, dict)) else True): return 1
     desc = html.unescape(re.sub(r'<[^>]+>', ' ', j.get('description') or ''))
-    # "ilma HCP-ta", "no handicap", "bez handikepa", "ohne Vorgabe" mean the opposite (Break & Run 9-ball 2026 vol.2, 3 Dec 2026)
-    desc = re.sub(r'\b(ilma|without|no|non|not|bez|ohne|ilman|utan|uden|uten|sin|be|zonder|nėra|nav|ei ole)[\s:-]*(a\s+)?(hcp|handi\w*|hendi\w*|vorgabe)\w*', ' ', desc, flags=re.I)
-    desc = re.sub(r'(hcp|handi\w*|hendi\w*|vorgabe)[\s:-]*(no|nein|ei|ne|nėra|none|off)\b', ' ', desc, flags=re.I)
-    return 1 if re.search(r'handi|hcp|hendi|vorgabe', desc, re.I) else 0
+    return handicap_text(desc)
+
+# Handicap words in an event description. Lithuanian "fora" (foros, forų, forais ...) and "pranašumo sistema" (advantage system),
+# "handycap" and Estonian "händikäp" added 23 Dec 2026: Uptown lyga, Black Ball weekly, Entry and Club 9 events were missed.
+# Plain "pranašumas" (advantage) is not enough: it is also used for seeding, league points or being late.
+_HCP = r'(?:hcp|handi\w*|händi\w*|handyc\w*|hendi\w*|vorgabe)'
+_LT_FORA = re.compile(r'\bfor(?:a|ą|os|ų|as|ai|ais|omis|oms)\b', re.I)
+_LT_LETTERS = re.compile(r'[ąęėįųū]|\b(?:ir|turnyr\w*|žaid\w*)\b', re.I)   # "fora", "foras" are also Portuguese: only in Lithuanian texts
+_LT_ADVANTAGE = re.compile(r'pranašumo sistem', re.I)
+def handicap_text(desc):
+    # "ilma HCP-ta", "no handicap", "bez handikepa", "ohne Vorgabe", "be forų" mean the opposite (Break & Run 9-ball 2026 vol.2, 3 Dec 2026)
+    desc = re.sub(r'\b(ilma|without|no|non|not|bez|ohne|ilman|utan|uden|uten|sin|be|zonder|nėra|nav|ei ole)[\s:-]*(a\s+)?(' + _HCP + r'\w*|for[ųaąo]s?\b|pranašumo sistem\w*)', ' ', desc, flags=re.I)
+    desc = re.sub(_HCP + r'[\s:-]*(no|nein|ei|ne|nėra|none|off)\b', ' ', desc, flags=re.I)
+    if re.search(_HCP, desc, re.I) or _LT_ADVANTAGE.search(desc): return 1
+    return 1 if _LT_FORA.search(desc) and len(_LT_LETTERS.findall(desc)) >= 3 else 0
 
 def fetch(tid):
     """Tournament row:

@@ -35,8 +35,8 @@ import collections
 import re
 
 # Event names that mean handicap: Baribal Monday events (Baribali Esmaspäevak in all spellings, also Barica/Barika), Baribal HC,
-# and 'fora' (handicap in Lithuanian, Russian фора). Baribal Estonia-Finland events are not handicap.
-HANDICAP_NAME = re.compile(r'bari(?:bal|[ck]a)\w*\s+(?:suvine\s+)?esma\w*|baribal\w*\s+hc\b|\bfora\b|фора', re.I)
+# and 'fora', 'su forais' (handicap in Lithuanian, Russian фора). Baribal Estonia-Finland events are not handicap.
+HANDICAP_NAME = re.compile(r'bari(?:bal|[ck]a)\w*\s+(?:suvine\s+)?esma\w*|baribal\w*\s+hc\b|\bfora(?:is)?\b|фора', re.I)
 THIRD_PLACE = re.compile(r'3rd|third|bronz|3\.? ?(?:vieta|koht|place)|treči|kolmand|trešā', re.I)
 SEMI = re.compile(r'semi|pusfin|pusfināl|pusfinal|poolfin|1/2', re.I)
 FINAL = re.compile(r'^\s*(final|finals|fināls|finalas|finaal|finale)\s*$', re.I)
@@ -46,6 +46,9 @@ TEST_OR_MONEY = re.compile(r'test|money', re.I)
 # Events known to be played with handicap although CueScore does not say so in its data (Aleksandrs 23 Nov 2026):
 # every Monday event of Hill Hill Billiard Cafe (Tallinn) since 2019.
 HILL_HILL = re.compile(r'hill\s*hill', re.I)
+# Lithuanian club leagues played with handicap in every edition, not always written in the description (Aleksandrs 23 Dec 2026):
+# Uptown billiards lyga (Kaunas) and ENTRY Lyga. The federation's A and B leagues are other events and count.
+LT_CLUB_LEAGUE = re.compile(r'^\s*(?:uptown billiards|entry) lyga\b', re.I)
 
 
 def name_handicap(name, organizer='', date=None):
@@ -53,6 +56,8 @@ def name_handicap(name, organizer='', date=None):
     if HANDICAP_NAME.search(name or ''): return 'handicap (Baribal Monday, Baribal HC or "fora" in the name)'
     if date is not None and date.weekday() == 0 and (HILL_HILL.search(organizer or '') or HILL_HILL.search(name or '')):
         return 'handicap (Hill Hill Monday event)'
+    if LT_CLUB_LEAGUE.search(name or ''):
+        return 'handicap (Uptown lyga or ENTRY Lyga)'
     return None
 
 

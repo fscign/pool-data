@@ -2,6 +2,7 @@ name: Tournament Service
 on:
   schedule:
     - cron: '1 1 * * *'
+    - cron: '37 12 * * *'   # backup run: the site is sometimes down in the morning
   workflow_dispatch:
 permissions:
   contents: write

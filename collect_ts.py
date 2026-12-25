@@ -32,12 +32,15 @@ def say(*a):
     m = ' '.join(str(x) for x in a); print(m, flush=True); LOG.append(m)
 
 def req(method, url, **kw):
-    for i in range(4):
+    # The site is sometimes unreachable for a while (seen several mornings in Dec 2026),
+    # so wait longer between tries: 5 tries over about 12 minutes.
+    for i in range(5):
         try:
-            r = S.request(method, url, timeout=90, **kw); r.raise_for_status(); return r.text
-        except Exception:
-            if i == 3: raise
-            time.sleep(5 * (i + 1))
+            r = S.request(method, url, timeout=60, **kw); r.raise_for_status(); return r.text
+        except Exception as e:
+            if i == 4: raise
+            say(f'  retry {i + 1} after {type(e).__name__}')
+            time.sleep(30 * (i + 1))
 
 def countries():
     """Pool country codes from the search form (the list changes when new countries join)."""
